@@ -1,0 +1,13 @@
+{
+  "name": "nmd-social-suite",
+  "version": "1.0.0",
+  "description": "One-command social media content engine. Post to Instagram, Facebook, X/Twitter, LinkedIn, blog, newsletter, and credit forums simultaneously. Auto-posts via browser. Includes brand profile setup. Built by NMD ZAZA.",
+  "author": {
+    "name": "nmdzaza",
+    "email": "camjohn816@gmail.com"
+  },
+  "keywords": ["social media", "content creation", "instagram", "twitter", "linkedin", "newsletter", "automation"],
+  "skills": ["social-setup", "social"],
+  "requires_setup": true,
+  "setup_skill": "social-setup"
+}
