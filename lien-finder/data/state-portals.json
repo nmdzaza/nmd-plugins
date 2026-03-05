@@ -1,0 +1,559 @@
+{
+  "_note": "State-level lien search portals. Each state has UCC (Secretary of State) and state tax lien sources. County-level is handled in county-portals.json",
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "ucc_url": "https://sos.alabama.gov/ucc-search",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.revenue.alabama.gov/",
+      "state_tax_lien_note": "Alabama Dept of Revenue — public lien index",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=al",
+      "online_coverage": "partial"
+    },
+    "AK": {
+      "name": "Alaska",
+      "ucc_url": "https://www.commerce.alaska.gov/cbp/main/search/entities",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tax.alaska.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ak",
+      "note": "Alaska has boroughs not counties",
+      "online_coverage": "partial"
+    },
+    "AZ": {
+      "name": "Arizona",
+      "ucc_url": "https://ecorp.azcc.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.azdor.gov/",
+      "county_recorder_platform": "mixed",
+      "maricopa_recorder": "https://recorder.maricopa.gov/",
+      "pima_recorder": "https://recorder.pima.gov/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=az",
+      "online_coverage": "good"
+    },
+    "AR": {
+      "name": "Arkansas",
+      "ucc_url": "https://www.sos.arkansas.gov/corps/search_all.php",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.dfa.arkansas.gov/",
+      "county_recorder_platform": "mixed",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ar",
+      "online_coverage": "partial"
+    },
+    "CA": {
+      "name": "California",
+      "ucc_url": "https://businesssearch.sos.ca.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.ftb.ca.gov/",
+      "county_recorder_platform": "mixed",
+      "la_recorder": "https://lavote.gov/apps/Rec_Assessment/",
+      "orange_recorder": "https://cr.ocgov.com/recorderef/",
+      "sd_recorder": "https://arcc.sdcounty.ca.gov/",
+      "sf_recorder": "https://sfassessor.org/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ca",
+      "online_coverage": "excellent",
+      "note": "58 counties — major ones all online"
+    },
+    "CO": {
+      "name": "Colorado",
+      "ucc_url": "https://www.sos.state.co.us/biz/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.colorado.gov/tax/",
+      "county_recorder_platform": "mixed",
+      "denver_recorder": "https://www.denvergov.org/assessor",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=co",
+      "online_coverage": "good"
+    },
+    "CT": {
+      "name": "Connecticut",
+      "ucc_url": "https://www.concord-sots.ct.gov/CONCORD/",
+      "ucc_platform": "concord",
+      "state_tax_lien_url": "https://portal.ct.gov/DRS",
+      "county_recorder_platform": "town-based",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ct",
+      "note": "CT uses towns not counties for recording",
+      "online_coverage": "partial"
+    },
+    "DE": {
+      "name": "Delaware",
+      "ucc_url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://revenue.delaware.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=de",
+      "online_coverage": "partial"
+    },
+    "FL": {
+      "name": "Florida",
+      "ucc_url": "https://dos.myflorida.com/sunbiz/search/",
+      "ucc_platform": "sunbiz",
+      "state_tax_lien_url": "https://floridarevenue.com/",
+      "county_recorder_platform": "govos",
+      "miami_recorder": "https://www.miami-dadeclerk.com/",
+      "broward_recorder": "https://www.browardclerk.org/",
+      "orange_recorder": "https://www.myorangeclerk.com/",
+      "hillsborough_recorder": "https://www.hillsclerk.com/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=fl",
+      "online_coverage": "excellent",
+      "note": "Most FL counties use GovOS platform"
+    },
+    "GA": {
+      "name": "Georgia",
+      "ucc_url": "https://sos.ga.gov/index.php/corporations",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://dor.georgia.gov/",
+      "county_recorder_platform": "mixed",
+      "fulton_recorder": "https://fultoncountyga.gov/services/property-and-taxes",
+      "gwinnett_recorder": "https://www.gwinnettcounty.com/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ga",
+      "online_coverage": "good"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "ucc_url": "https://hbe.ehawaii.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.hawaii.gov/",
+      "county_recorder_platform": "custom",
+      "recorder_url": "https://boc.hawaii.gov/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=hi",
+      "online_coverage": "good",
+      "note": "State-level bureau of conveyances"
+    },
+    "ID": {
+      "name": "Idaho",
+      "ucc_url": "https://sos.idaho.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.idaho.gov/",
+      "county_recorder_platform": "mixed",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=id",
+      "online_coverage": "partial"
+    },
+    "IL": {
+      "name": "Illinois",
+      "ucc_url": "https://apps.ilsos.gov/uccsearch/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www2.illinois.gov/rev/",
+      "county_recorder_platform": "fidlar",
+      "cook_recorder": "https://www.cookcountyil.gov/agency/recorder-deeds",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=il",
+      "online_coverage": "good",
+      "note": "Many IL counties use Fidlar platform"
+    },
+    "IN": {
+      "name": "Indiana",
+      "ucc_url": "https://bsd.sos.in.gov/PublicBusinessSearch",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.in.gov/dor/",
+      "county_recorder_platform": "fidlar",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=in",
+      "online_coverage": "good",
+      "note": "Most IN counties use Fidlar"
+    },
+    "IA": {
+      "name": "Iowa",
+      "ucc_url": "https://sos.iowa.gov/search/ucc/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.iowa.gov/",
+      "county_recorder_platform": "fidlar",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ia",
+      "online_coverage": "good",
+      "note": "Iowa uses Fidlar heavily"
+    },
+    "KS": {
+      "name": "Kansas",
+      "ucc_url": "https://sos.ks.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.ksrevenue.gov/",
+      "county_recorder_platform": "mixed",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ks",
+      "online_coverage": "partial"
+    },
+    "KY": {
+      "name": "Kentucky",
+      "ucc_url": "https://sos.ky.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://revenue.ky.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ky",
+      "online_coverage": "partial"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "ucc_url": "https://www.sos.la.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://revenue.louisiana.gov/",
+      "county_recorder_platform": "custom",
+      "note": "LA uses parishes not counties",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=la",
+      "online_coverage": "partial"
+    },
+    "ME": {
+      "name": "Maine",
+      "ucc_url": "https://www.maine.gov/sos/cec/corp/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.maine.gov/revenue/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=me",
+      "online_coverage": "partial"
+    },
+    "MD": {
+      "name": "Maryland",
+      "ucc_url": "https://sos.maryland.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.marylandtaxes.gov/",
+      "county_recorder_platform": "mdlandrec",
+      "recorder_url": "https://mdlandrec.net/main/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=md",
+      "online_coverage": "excellent",
+      "note": "Maryland Land Records covers most counties"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "ucc_url": "https://corp.sec.state.ma.us/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.mass.gov/dor",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ma",
+      "online_coverage": "partial"
+    },
+    "MI": {
+      "name": "Michigan",
+      "ucc_url": "https://www.michigan.gov/lara/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.michigan.gov/taxes/",
+      "county_recorder_platform": "mixed",
+      "wayne_recorder": "https://www.waynecounty.com/elected/register-of-deeds/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=mi",
+      "online_coverage": "good"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "ucc_url": "https://mblsportal.sos.state.mn.us/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.revenue.state.mn.us/",
+      "county_recorder_platform": "mixed",
+      "hennepin_recorder": "https://www.hennepin.us/recorder",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=mn",
+      "online_coverage": "good"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "ucc_url": "https://www.sos.ms.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.dor.ms.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ms",
+      "online_coverage": "partial"
+    },
+    "MO": {
+      "name": "Missouri",
+      "ucc_url": "https://www.sos.mo.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://dor.mo.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=mo",
+      "online_coverage": "partial"
+    },
+    "MT": {
+      "name": "Montana",
+      "ucc_url": "https://sosmt.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://mtrevenue.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=mt",
+      "online_coverage": "partial"
+    },
+    "NE": {
+      "name": "Nebraska",
+      "ucc_url": "https://www.sos.ne.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://revenue.nebraska.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ne",
+      "online_coverage": "partial"
+    },
+    "NV": {
+      "name": "Nevada",
+      "ucc_url": "https://esos.nv.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.nv.gov/",
+      "county_recorder_platform": "custom",
+      "clark_recorder": "https://www.clarkcountynv.gov/government/assessor/",
+      "washoe_recorder": "https://www.washoecounty.gov/assessor/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nv",
+      "online_coverage": "good"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "ucc_url": "https://quickstart.sos.nh.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.revenue.nh.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nh",
+      "online_coverage": "partial"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "ucc_url": "https://www.njportal.com/DOR/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.state.nj.us/treasury/taxation/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nj",
+      "online_coverage": "good"
+    },
+    "NM": {
+      "name": "New Mexico",
+      "ucc_url": "https://www.sos.nm.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tax.newmexico.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nm",
+      "online_coverage": "partial"
+    },
+    "NY": {
+      "name": "New York",
+      "ucc_url": "https://www.dos.ny.gov/corps/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tax.ny.gov/",
+      "county_recorder_platform": "custom",
+      "nyc_recorder": "https://a836-acris.nyc.gov/CP/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ny",
+      "online_coverage": "excellent",
+      "note": "NYC uses ACRIS — best public records system in the US"
+    },
+    "NC": {
+      "name": "North Carolina",
+      "ucc_url": "https://www.sosnc.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.ncdor.gov/",
+      "county_recorder_platform": "mixed",
+      "wake_recorder": "https://www.wake.gov/departments-agencies/register-of-deeds",
+      "mecklenburg_recorder": "https://www.mecklenburgcountync.gov/government/departments-a-z/register-of-deeds",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nc",
+      "online_coverage": "good"
+    },
+    "ND": {
+      "name": "North Dakota",
+      "ucc_url": "https://sos.nd.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tax.nd.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=nd",
+      "online_coverage": "partial"
+    },
+    "OH": {
+      "name": "Ohio",
+      "ucc_url": "https://www5.sos.state.oh.us/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.ohio.gov/",
+      "county_recorder_platform": "custom",
+      "cuyahoga_recorder": "https://fiscalofficer.cuyahogacounty.gov/",
+      "franklin_recorder": "https://recorder.franklincountyohio.gov/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=oh",
+      "online_coverage": "good"
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "ucc_url": "https://www.sos.ok.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://oktax.state.ok.us/",
+      "county_recorder_platform": "custom",
+      "oklahoma_recorder": "https://www.oklahomacounty.org/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ok",
+      "online_coverage": "partial"
+    },
+    "OR": {
+      "name": "Oregon",
+      "ucc_url": "https://sos.oregon.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.oregon.gov/dor/",
+      "county_recorder_platform": "mixed",
+      "multnomah_recorder": "https://www.multco.us/records",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=or",
+      "online_coverage": "good"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "ucc_url": "https://www.corporations.pa.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.revenue.pa.gov/",
+      "county_recorder_platform": "custom",
+      "philly_recorder": "https://recorder.phila.gov/",
+      "allegheny_recorder": "https://www.alleghenycounty.us/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=pa",
+      "online_coverage": "good"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "ucc_url": "https://business.sos.ri.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.ri.gov/taxation/",
+      "county_recorder_platform": "town-based",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ri",
+      "note": "RI uses city/town clerks for recording",
+      "online_coverage": "partial"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "ucc_url": "https://sos.sc.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://dor.sc.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=sc",
+      "online_coverage": "partial"
+    },
+    "SD": {
+      "name": "South Dakota",
+      "ucc_url": "https://sosenterprise.sd.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://dor.sd.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=sd",
+      "online_coverage": "partial"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "ucc_url": "https://tnbear.tn.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tn.gov/revenue/",
+      "county_recorder_platform": "custom",
+      "davidson_recorder": "https://www.nashville.gov/register-of-deeds",
+      "shelby_recorder": "https://register.shelby.tn.us/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=tn",
+      "online_coverage": "partial"
+    },
+    "TX": {
+      "name": "Texas",
+      "ucc_url": "https://direct.sos.state.tx.us/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://comptroller.texas.gov/",
+      "county_recorder_platform": "tyler-iqs",
+      "harris_recorder": "https://www.cclerk.hctx.net/",
+      "dallas_recorder": "https://www.dallascounty.org/departments/countyclerk/",
+      "tarrant_recorder": "https://www.tarrantcounty.com/en/county-clerk.html",
+      "bexar_recorder": "https://www.bexar.org/1497/County-Clerk",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=tx",
+      "online_coverage": "excellent",
+      "note": "TX has 254 counties, most use Tyler Technologies"
+    },
+    "UT": {
+      "name": "Utah",
+      "ucc_url": "https://secure.utah.gov/bes/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.utah.gov/",
+      "county_recorder_platform": "custom",
+      "salt_lake_recorder": "https://slco.org/recorder/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=ut",
+      "online_coverage": "good"
+    },
+    "VT": {
+      "name": "Vermont",
+      "ucc_url": "https://www.sec.state.vt.us/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.vermont.gov/",
+      "county_recorder_platform": "town-based",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=vt",
+      "note": "VT uses town clerks for recording",
+      "online_coverage": "partial"
+    },
+    "VA": {
+      "name": "Virginia",
+      "ucc_url": "https://sccefile.scc.virginia.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.tax.virginia.gov/",
+      "county_recorder_platform": "custom",
+      "state_land_records": "https://www.deedbook.vgs.virginia.gov/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=va",
+      "online_coverage": "good",
+      "note": "Virginia has unified land records portal"
+    },
+    "WA": {
+      "name": "Washington",
+      "ucc_url": "https://www.sos.wa.gov/corps/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://dor.wa.gov/",
+      "county_recorder_platform": "custom",
+      "king_recorder": "https://recordsearch.kingcounty.gov/",
+      "pierce_recorder": "https://www.piercecountywa.gov/",
+      "snohomish_recorder": "https://www.snohomishcountywa.gov/",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=wa",
+      "online_coverage": "good"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "ucc_url": "https://apps.wv.gov/sos/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://tax.wv.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=wv",
+      "online_coverage": "partial"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "ucc_url": "https://www.wdfi.org/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://www.revenue.wi.gov/",
+      "county_recorder_platform": "fidlar",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=wi",
+      "online_coverage": "good",
+      "note": "WI counties largely use Fidlar"
+    },
+    "WY": {
+      "name": "Wyoming",
+      "ucc_url": "https://wyobiz.wyo.gov/",
+      "ucc_platform": "custom",
+      "state_tax_lien_url": "https://revenue.wyo.gov/",
+      "county_recorder_platform": "custom",
+      "netr_url": "https://www.netronline.com/state_records.aspx?state=wy",
+      "online_coverage": "partial"
+    }
+  },
+  "federal": {
+    "irs_tax_liens": {
+      "name": "IRS Federal Tax Liens",
+      "note": "Federal tax liens are filed at the county recorder level — search county recorder AND IRS FOIA portal",
+      "irs_lien_portal": "https://lienindex.irs.gov/",
+      "search_method": "county recorder search by owner name"
+    },
+    "pacer": {
+      "name": "PACER — Federal Court Records",
+      "url": "https://pacer.uscourts.gov/",
+      "note": "Bankruptcy filings, federal judgments — $0.10/page but first $30 free per quarter",
+      "search_method": "name search, state filter"
+    }
+  },
+  "aggregators": {
+    "netr_online": {
+      "name": "NETR Online",
+      "url": "https://www.netronline.com/",
+      "note": "Free aggregator — covers most states, links directly to county portals. Use as fallback when county not specifically mapped.",
+      "coverage": "all 50 states"
+    },
+    "publicrecordsnow": {
+      "name": "Public Records Now",
+      "url": "https://www.publicrecordsnow.com/",
+      "note": "Free aggregator for person-based searches",
+      "coverage": "nationwide"
+    }
+  },
+  "platforms": {
+    "tyler-iqs": {
+      "name": "Tyler Technologies iQS",
+      "note": "Used by hundreds of counties — especially Texas. URL pattern varies but search interface is standardized.",
+      "counties_covered": "600+ counties nationwide",
+      "search_tip": "Look for search.{county}.{state}.us or county clerk portal with Document Search"
+    },
+    "fidlar": {
+      "name": "Fidlar Technologies",
+      "note": "Common in Midwest — Iowa, Illinois, Indiana, Wisconsin",
+      "counties_covered": "200+ counties",
+      "url_pattern": "https://{county}.fidlar.com/"
+    },
+    "govos": {
+      "name": "GovOS (formerly SOE Software)",
+      "note": "Common in Florida and southeast",
+      "counties_covered": "150+ counties"
+    }
+  }
+}

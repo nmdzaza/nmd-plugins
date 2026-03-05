@@ -1,0 +1,9 @@
+{
+  "name": "lien-finder",
+  "version": "1.0.0",
+  "description": "Search all 50 states and 3,000+ counties for property liens — mechanic's liens, tax liens, judgment liens, HOA liens, UCC filings, and federal IRS liens. Live searches against real government portals.",
+  "author": "NMD Plugins",
+  "skills": ["lien-finder"],
+  "keywords": ["liens", "public records", "real estate", "title search", "tax liens", "judgments", "UCC"],
+  "price": "$197/month"
+}
